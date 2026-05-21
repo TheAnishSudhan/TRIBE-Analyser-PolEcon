@@ -1,0 +1,785 @@
+[
+    {
+        "id": "7785bada-5110-4a99-921a-3dfa359d4792",
+        "input": "scary",
+        "emotion": "Simulated Response",
+        "activation_nodes": [
+            1,
+            5,
+            10
+        ],
+        "timestamp": "2026-05-20T13:58:17.927009"
+    },
+    {
+        "id": "75a20a4c-fe0f-400d-b89b-e4c035c58787",
+        "input": "bruhhh",
+        "emotion": "Simulated Response",
+        "activation_nodes": [
+            1,
+            5,
+            10
+        ],
+        "timestamp": "2026-05-20T13:58:17.929211"
+    },
+    {
+        "id": "c0dce66b-49c7-47cd-bf98-2fd28bb412bb",
+        "input": "painful",
+        "emotion": "Simulated Response",
+        "activation_nodes": [
+            1,
+            5,
+            10
+        ],
+        "timestamp": "2026-05-20T13:58:17.929765"
+    },
+    {
+        "id": "8760d80b-326b-4f46-b413-bbd5af75fec5",
+        "input": "predator",
+        "emotion": "Simulated Response",
+        "activation_nodes": [
+            1,
+            5,
+            10
+        ],
+        "timestamp": "2026-05-20T13:58:17.930157"
+    },
+    {
+        "id": "17f1ef44-3088-491f-9c4a-15c46cf08ad5",
+        "input": "tree",
+        "emotion": "Simulated Response",
+        "activation_nodes": [
+            1,
+            5,
+            10
+        ],
+        "timestamp": "2026-05-20T13:58:17.930638"
+    },
+    {
+        "id": "7d9451b1-d31e-4191-a710-780cccc1d3fd",
+        "input": "predator",
+        "emotion": "Simulated Response",
+        "activation_nodes": [
+            1,
+            5,
+            10
+        ],
+        "timestamp": "2026-05-20T14:21:11.936346"
+    },
+    {
+        "id": "acecc72c-3875-4732-ab97-f664873005a9",
+        "input": "predator",
+        "emotion": "Simulated Analysis",
+        "activation_nodes": [
+            1,
+            5,
+            10,
+            20,
+            50,
+            100,
+            200,
+            500,
+            1000
+        ],
+        "timestamp": "2026-05-20T14:26:28.916699"
+    },
+    {
+        "id": "e298f3af-9aa2-47bf-a282-69ac0e39a59a",
+        "input": "predator",
+        "emotion": "TENSION",
+        "pattern": "Anterior cingulate loop activation paired with hippocampus arousal.",
+        "regions": [
+            "Right Pallidum",
+            "Right Thalamus",
+            "Right Amygdala",
+            "Brain-Stem",
+            "Right Putamen"
+        ],
+        "timestamp": "2026-05-20T15:10:38.060640"
+    },
+    {
+        "id": "6bcf133c-49aa-4c24-ab49-1f6da6d6586c",
+        "input": "gross",
+        "emotion": "FEAR",
+        "pattern": "Amniotic amygdalar resonance with heightened brainstem reactivity.",
+        "regions": [
+            "Right Caudate",
+            "Left Hippocampus",
+            "Right Thalamus",
+            "Left Pallidum",
+            "Right Hippocampus"
+        ],
+        "timestamp": "2026-05-20T15:10:43.364780"
+    },
+    {
+        "id": "34b56520-237d-477b-8739-018167355a1f",
+        "input": "caterpillar",
+        "emotion": "FEAR",
+        "pattern": "Amniotic amygdalar resonance with heightened brainstem reactivity.",
+        "regions": [
+            "Left Caudate",
+            "Left Thalamus",
+            "Left Amygdala",
+            "Right Putamen"
+        ],
+        "timestamp": "2026-05-20T15:11:04.426302"
+    },
+    {
+        "id": "4ab70edf-c2fa-4bb2-b0c3-747a344f0404",
+        "input": "pest",
+        "emotion": "FEAR",
+        "pattern": "Amniotic amygdalar resonance with heightened brainstem reactivity.",
+        "regions": [
+            "Right Caudate",
+            "Right Thalamus",
+            "Right Hippocampus",
+            "Brain-Stem",
+            "Right Putamen"
+        ],
+        "timestamp": "2026-05-20T15:11:09.025203"
+    },
+    {
+        "id": "6c832c03-9eee-423d-8cb7-256218bf76e3",
+        "input": "hello",
+        "emotion": "TENSION",
+        "pattern": "Anterior cingulate loop activation paired with hippocampus arousal.",
+        "regions": [
+            "Right Amygdala",
+            "Left Thalamus",
+            "Left Amygdala",
+            "Right Hippocampus",
+            "Brain-Stem"
+        ],
+        "timestamp": "2026-05-20T15:16:38.369323"
+    },
+    {
+        "id": "28465809-2544-43b1-b6bd-d1e34c5a84e4",
+        "input": "anxiety",
+        "emotion": "EUPHORIA",
+        "pattern": "Intense dopaminergic surges across the basal ganglia.",
+        "regions": [
+            "Left Pallidum",
+            "Brain-Stem",
+            "Left Caudate",
+            "Left Putamen",
+            "Right Caudate"
+        ],
+        "timestamp": "2026-05-20T15:19:53.135853"
+    },
+    {
+        "id": "b441f59f-06a3-44c0-a15e-6364e41b2c1d",
+        "input": "loss",
+        "emotion": "FEAR",
+        "pattern": "Amniotic amygdalar resonance with heightened brainstem reactivity.",
+        "regions": [
+            "Right Putamen",
+            "Right Pallidum",
+            "Left Putamen",
+            "Right Thalamus"
+        ],
+        "timestamp": "2026-05-20T15:23:54.377183"
+    },
+    {
+        "id": "109b001b-0a9f-4abe-bef3-e4eedabae46d",
+        "input": "loss",
+        "emotion": "SURPRISE",
+        "pattern": "Thalamic-cortical synchronization indicating rapid stimulus re-evaluation.",
+        "regions": [
+            "Right Thalamus",
+            "Brain-Stem",
+            "Right Putamen",
+            "Left Hippocampus"
+        ],
+        "timestamp": "2026-05-20T15:24:54.460804"
+    },
+    {
+        "id": "20a22479-15de-46aa-8a3d-3aeb33abb08f",
+        "input": "pain",
+        "emotion": "TENSION",
+        "pattern": "Anterior cingulate loop activation paired with hippocampus arousal.",
+        "regions": [
+            "Right Pallidum",
+            "Left Caudate",
+            "Right Hippocampus"
+        ],
+        "timestamp": "2026-05-20T15:25:07.337047"
+    },
+    {
+        "id": "b243ac85-9e9a-4adb-81f1-fd0c55c4a071",
+        "input": "grief",
+        "emotion": "EUPHORIA",
+        "pattern": "Intense dopaminergic surges across the basal ganglia.",
+        "regions": [
+            "Left Hippocampus",
+            "Left Putamen",
+            "Right Hippocampus",
+            "Right Amygdala",
+            "Brain-Stem"
+        ],
+        "timestamp": "2026-05-20T15:25:09.224790"
+    },
+    {
+        "id": "2408c614-3b98-4bad-b987-11ced039fe17",
+        "input": "pain",
+        "emotion": "TENSION",
+        "pattern": "Anterior cingulate loop activation paired with hippocampus arousal.",
+        "regions": [
+            "Right Amygdala",
+            "Left Pallidum",
+            "Left Thalamus"
+        ],
+        "timestamp": "2026-05-20T15:26:56.017795"
+    },
+    {
+        "id": "0e06b3f6-0420-44e0-8de7-ca8bf576fdb0",
+        "input": "loss",
+        "emotion": "FEAR",
+        "pattern": "Amniotic amygdalar resonance with heightened brainstem reactivity.",
+        "regions": [
+            "Left Pallidum",
+            "Left Thalamus",
+            "Right Putamen",
+            "Left Caudate"
+        ],
+        "timestamp": "2026-05-20T15:26:58.090083"
+    },
+    {
+        "id": "841cfb54-7b6f-48a9-9ed8-44801fcc41e7",
+        "input": "grief",
+        "emotion": "EUPHORIA",
+        "pattern": "Intense dopaminergic surges across the basal ganglia.",
+        "regions": [
+            "Brain-Stem",
+            "Right Thalamus",
+            "Left Thalamus",
+            "Right Pallidum"
+        ],
+        "timestamp": "2026-05-20T15:27:07.292625"
+    },
+    {
+        "id": "d0b14362-c823-4a0e-91b0-b1ca38fecf58",
+        "input": "pest",
+        "emotion": "FEAR",
+        "pattern": "Amniotic amygdalar resonance with heightened brainstem reactivity.",
+        "regions": [
+            "Left Putamen",
+            "Right Hippocampus",
+            "Right Thalamus",
+            "Right Amygdala",
+            "Left Hippocampus"
+        ],
+        "timestamp": "2026-05-20T15:27:15.274952"
+    },
+    {
+        "id": "80b1e2e3-ce37-4fe6-9682-c36f2e81bb50",
+        "input": "predator",
+        "emotion": "JOINT",
+        "pattern": "Coordinated firing in ventral striatum and medial prefrontal pathways.",
+        "regions": [
+            "Left Putamen",
+            "Left Caudate",
+            "Left Pallidum",
+            "Right Thalamus",
+            "Right Amygdala"
+        ],
+        "timestamp": "2026-05-20T15:27:22.530521"
+    },
+    {
+        "id": "ab4d6f43-c7bd-497b-b71a-6ae7f8578036",
+        "input": "caterpillar",
+        "emotion": "JOINT",
+        "pattern": "Coordinated firing in ventral striatum and medial prefrontal pathways.",
+        "regions": [
+            "Brain-Stem",
+            "Left Caudate",
+            "Left Thalamus",
+            "Right Amygdala",
+            "Left Hippocampus"
+        ],
+        "timestamp": "2026-05-20T15:27:36.396670"
+    },
+    {
+        "id": "2bffbdd6-4161-4100-b586-7aa1eab05f79",
+        "input": "predator",
+        "emotion": "Reinforced Habit",
+        "pattern": "Basal ganglia signaling tied to motor reinforcement and ritualistic emotional patterns.",
+        "regions": [
+            "Left Pallidum",
+            "Right Putamen",
+            "Left Putamen",
+            "Right Caudate"
+        ],
+        "timestamp": "2026-05-20T15:29:19.877428"
+    },
+    {
+        "id": "8bbc46e7-c9c3-46e8-bda3-9a2cb2ba950e",
+        "input": "pest",
+        "emotion": "Reinforced Habit",
+        "pattern": "Basal ganglia signaling tied to motor reinforcement and ritualistic emotional patterns.",
+        "regions": [
+            "Left Pallidum",
+            "Left Putamen",
+            "Right Caudate",
+            "Left Caudate"
+        ],
+        "timestamp": "2026-05-20T15:29:21.789838"
+    },
+    {
+        "id": "a77fbf1c-8964-4430-8959-728898c2b7cb",
+        "input": "caterpillar",
+        "emotion": "Melancholy",
+        "pattern": "Simulated high-frequency oscillation in limbic-cortical pathways.",
+        "regions": [
+            "Left Pallidum",
+            "Right Putamen",
+            "Left Putamen",
+            "Right Caudate"
+        ],
+        "timestamp": "2026-05-20T15:29:29.850450"
+    },
+    {
+        "id": "8c1cfd47-a456-43e5-8f45-b9df07c8da91",
+        "input": "pest",
+        "emotion": "Nostalgic Recall",
+        "pattern": "Engagement of hippocampal circuits linked to autobiographical memory and contextual depth.",
+        "regions": [
+            "Right Caudate",
+            "Left Putamen",
+            "Right Putamen",
+            "Left Hippocampus",
+            "Left Pallidum"
+        ],
+        "timestamp": "2026-05-20T15:30:41.499437"
+    },
+    {
+        "id": "c9857316-c8ca-4c6e-a507-b882cf7db242",
+        "input": "predator",
+        "emotion": "Awe",
+        "pattern": "Simulated high-frequency oscillation in limbic-cortical pathways.",
+        "regions": [
+            "Left Putamen",
+            "Right Caudate",
+            "Right Putamen",
+            "Left Pallidum"
+        ],
+        "timestamp": "2026-05-20T15:30:44.444584"
+    },
+    {
+        "id": "b143e930-b6ae-4c22-9f59-a574709d42d1",
+        "input": "caterpillar",
+        "emotion": "Nostalgic Recall",
+        "pattern": "Engagement of hippocampal circuits linked to autobiographical memory and contextual depth.",
+        "regions": [
+            "Right Caudate",
+            "Left Putamen",
+            "Right Putamen",
+            "Left Hippocampus",
+            "Left Pallidum"
+        ],
+        "timestamp": "2026-05-20T15:30:48.174673"
+    },
+    {
+        "id": "63c8f7d6-ce4c-4d2d-9118-d606e3f3aa6f",
+        "input": "pest",
+        "emotion": "Decoding Interference",
+        "pattern": "[Errno 2] No such file or directory: 'uvx'",
+        "regions": [],
+        "timestamp": "2026-05-20T16:05:11.860045"
+    },
+    {
+        "id": "cc876bdf-ad6a-48a8-b48f-363459f4904a",
+        "input": "grief",
+        "emotion": "Decoding Interference",
+        "pattern": "[Errno 2] No such file or directory: 'uvx'",
+        "regions": [],
+        "timestamp": "2026-05-20T16:05:20.978180"
+    },
+    {
+        "id": "9e486958-92ec-4820-ad71-12b223104349",
+        "input": "pest",
+        "emotion": "Decoding Interference",
+        "pattern": "1 validation error for Word\ntimeline\n  Field required [type=missing, input_value={'text': 'pest', 'start':... 'english', 'extra': {}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "regions": [],
+        "timestamp": "2026-05-20T16:14:09.311642"
+    },
+    {
+        "id": "64817737-5097-4483-b734-36860e17b369",
+        "input": "pest",
+        "emotion": "Decoding Interference",
+        "pattern": "Empty text or context for target_words ('pest',)",
+        "regions": [],
+        "timestamp": "2026-05-20T16:15:35.003952"
+    },
+    {
+        "id": "4220e8a9-6aae-4ecc-958e-fd3e289529c0",
+        "input": "pest",
+        "emotion": "Sensory Hyper-Focus",
+        "pattern": "Intense thalamic relay activity suggesting heightened awareness of incoming stimuli.",
+        "regions": [
+            "Right Caudate",
+            "Left Thalamus",
+            "Left Caudate",
+            "Right Thalamus",
+            "Right Pallidum"
+        ],
+        "timestamp": "2026-05-20T16:16:47.334440"
+    },
+    {
+        "id": "46f55ce3-215f-4ca9-b078-ab5bf72984ca",
+        "input": "predator",
+        "emotion": "Primal Fear",
+        "pattern": "High visceral arousal and rapid response preparation in the amygdaloid complex.",
+        "regions": [
+            "Right Putamen",
+            "Right Caudate",
+            "Left Thalamus",
+            "Left Putamen",
+            "Left Amygdala"
+        ],
+        "timestamp": "2026-05-20T16:16:52.367091"
+    },
+    {
+        "id": "c74c3ddf-7ce6-41b0-8935-4972beaa8b54",
+        "input": "pest",
+        "emotion": "Decoding Interference",
+        "pattern": "Empty text or context for target_words ('pest',)",
+        "regions": [],
+        "timestamp": "2026-05-20T16:17:27.416723"
+    },
+    {
+        "id": "0cc42a36-3bc2-4c1f-b2a6-166dc114ef05",
+        "input": "pest",
+        "emotion": "Decoding Interference",
+        "pattern": "Empty text or context for target_words ('pest',)",
+        "regions": [],
+        "timestamp": "2026-05-20T16:18:28.559170"
+    },
+    {
+        "id": "61149b4f-7e83-482f-a4cf-a27845b4144c",
+        "input": "pest",
+        "emotion": "Primal Fear",
+        "pattern": "Significant bilateral amygdala firing indicating high-arousal threat processing.",
+        "regions": [
+            "Left Amygdala",
+            "Right Amygdala"
+        ],
+        "timestamp": "2026-05-20T16:21:10.653633"
+    },
+    {
+        "id": "09f1c6b1-c0e5-4b90-b683-c617d7788c39",
+        "input": "predator",
+        "emotion": "Primal Fear",
+        "pattern": "Significant bilateral amygdala firing indicating high-arousal threat processing.",
+        "regions": [
+            "Left Amygdala",
+            "Right Amygdala"
+        ],
+        "timestamp": "2026-05-20T16:21:16.222724"
+    },
+    {
+        "id": "c88144b6-32b3-45e7-816b-1b82e72a3740",
+        "input": "caterpillar",
+        "emotion": "Nuanced Neutrality",
+        "pattern": "Minimal subcortical engagement found or baseline activity detected.",
+        "regions": [],
+        "timestamp": "2026-05-20T16:28:43.066522"
+    },
+    {
+        "id": "44c4e1e3-0d1b-4a73-aa44-124d21023dde",
+        "input": "human",
+        "emotion": "Nuanced Neutrality",
+        "pattern": "Minimal subcortical engagement found or baseline activity detected.",
+        "regions": [],
+        "timestamp": "2026-05-20T16:35:38.227733"
+    },
+    {
+        "id": "d91ab236-a789-487c-803d-48eb9c6ef095",
+        "input": "man",
+        "emotion": "Nuanced Neutrality",
+        "pattern": "Minimal subcortical engagement found or baseline activity detected.",
+        "regions": [],
+        "timestamp": "2026-05-20T16:35:42.229714"
+    },
+    {
+        "id": "14a5067a-eaeb-4f31-8d27-933ad53468fe",
+        "input": "woman",
+        "emotion": "Nuanced Neutrality",
+        "pattern": "Minimal subcortical engagement found or baseline activity detected.",
+        "regions": [],
+        "timestamp": "2026-05-20T16:35:43.973971"
+    },
+    {
+        "id": "c08e60dc-72c7-4017-b216-8f5a86422815",
+        "input": "mother",
+        "emotion": "Nuanced Neutrality",
+        "pattern": "Minimal subcortical engagement found or baseline activity detected.",
+        "regions": [],
+        "timestamp": "2026-05-20T16:35:46.420576"
+    },
+    {
+        "id": "1db70999-208e-4e76-8006-0fc38d9ed762",
+        "input": "father",
+        "emotion": "Nuanced Neutrality",
+        "pattern": "Minimal subcortical engagement found or baseline activity detected.",
+        "regions": [],
+        "timestamp": "2026-05-20T16:35:48.126856"
+    },
+    {
+        "id": "a5875034-4dd1-4348-9364-af719b7b55fd",
+        "input": "parent",
+        "emotion": "Nuanced Neutrality",
+        "pattern": "Minimal subcortical engagement found or baseline activity detected.",
+        "regions": [],
+        "timestamp": "2026-05-20T16:35:49.870338"
+    },
+    {
+        "id": "ebfe4618-fc52-4d68-92c0-ea0f78fff004",
+        "input": "caregiver",
+        "emotion": "Nuanced Neutrality",
+        "pattern": "Minimal subcortical engagement found or baseline activity detected.",
+        "regions": [],
+        "timestamp": "2026-05-20T16:35:52.721096"
+    },
+    {
+        "id": "47da52bf-81c7-48fa-8539-4db211c3c97b",
+        "input": "hospice",
+        "emotion": "Nuanced Neutrality",
+        "pattern": "Minimal subcortical engagement found or baseline activity detected.",
+        "regions": [],
+        "timestamp": "2026-05-20T16:35:55.678060"
+    },
+    {
+        "id": "d5efbeca-344a-40eb-a6e2-363bf7fadd5c",
+        "input": "fire",
+        "emotion": "Nuanced Neutrality",
+        "pattern": "Minimal subcortical engagement found or baseline activity detected.",
+        "regions": [],
+        "timestamp": "2026-05-20T16:35:57.611785"
+    },
+    {
+        "id": "5ac4157e-9d47-4e24-9db1-f1f239748e43",
+        "input": "burning",
+        "emotion": "Nuanced Neutrality",
+        "pattern": "Minimal subcortical engagement found or baseline activity detected.",
+        "regions": [],
+        "timestamp": "2026-05-20T16:36:00.173684"
+    },
+    {
+        "id": "46d410e3-a9c4-428f-999e-9f76311537cd",
+        "input": "pest",
+        "emotion": "Primal Fear",
+        "pattern": "Significant bilateral amygdala firing indicating high-arousal threat processing.",
+        "regions": [
+            "Left Amygdala",
+            "Right Amygdala"
+        ],
+        "timestamp": "2026-05-20T16:36:04.371778"
+    },
+    {
+        "id": "879475e0-b75c-4497-9f1f-04e64811a2f7",
+        "input": "predator",
+        "emotion": "Primal Fear",
+        "pattern": "Significant bilateral amygdala firing indicating high-arousal threat processing.",
+        "regions": [
+            "Left Amygdala",
+            "Right Amygdala"
+        ],
+        "timestamp": "2026-05-20T16:36:07.270956"
+    },
+    {
+        "id": "858d10f9-636c-4014-bffb-b9d4323e693d",
+        "input": "cars",
+        "emotion": "Nuanced Neutrality",
+        "pattern": "Minimal subcortical engagement found or baseline activity detected.",
+        "regions": [],
+        "timestamp": "2026-05-20T16:36:08.660951"
+    },
+    {
+        "id": "e4892ae9-f189-451a-a105-e1148285d573",
+        "input": "fast cars",
+        "emotion": "Nuanced Neutrality",
+        "pattern": "Minimal subcortical engagement found or baseline activity detected.",
+        "regions": [],
+        "timestamp": "2026-05-20T16:36:11.700125"
+    },
+    {
+        "id": "79e96ffd-3c4e-47fe-90e9-6028df8a3d64",
+        "input": "accident",
+        "emotion": "Nuanced Neutrality",
+        "pattern": "Minimal subcortical engagement found or baseline activity detected.",
+        "regions": [],
+        "timestamp": "2026-05-20T16:36:13.284621"
+    },
+    {
+        "id": "d3858211-8054-4fcd-8d2a-650663b9381b",
+        "input": "catastrophe",
+        "emotion": "Nuanced Neutrality",
+        "pattern": "Minimal subcortical engagement found or baseline activity detected.",
+        "regions": [],
+        "timestamp": "2026-05-20T16:36:17.118231"
+    },
+    {
+        "id": "83e74b95-2d71-4846-956f-c1ec43688d31",
+        "input": "pes",
+        "emotion": "Nostalgic Recall",
+        "pattern": "Hippocampal pattern associated with the retrieval of memory-rich emotional context.",
+        "regions": [
+            "Left Hippocampus",
+            "Right Hippocampus"
+        ],
+        "timestamp": "2026-05-20T16:38:13.857995"
+    },
+    {
+        "id": "7bcd7941-fec7-4d80-bcae-16d432b6d8ac",
+        "input": "pest",
+        "emotion": "Sensory Hyper-Focus",
+        "pattern": "Intense thalamic relay activity suggesting heightened awareness of incoming stimuli.",
+        "regions": [
+            "Left Thalamus",
+            "Right Thalamus"
+        ],
+        "timestamp": "2026-05-20T16:38:16.505142"
+    },
+    {
+        "id": "b4ba8be9-6d43-4257-9a16-f456ba6e8097",
+        "input": "steroid",
+        "emotion": "Primal Fear",
+        "pattern": "Significant bilateral amygdala firing indicating high-arousal threat processing.",
+        "regions": [
+            "Left Amygdala",
+            "Right Amygdala"
+        ],
+        "timestamp": "2026-05-20T16:38:20.947163"
+    },
+    {
+        "id": "14d462dc-de1b-436a-aa9f-339335182014",
+        "input": "drugs",
+        "emotion": "Analytical Calculation",
+        "pattern": "Goal-oriented expectation and value mapping detected in the caudate nucleus.",
+        "regions": [
+            "Left Caudate",
+            "Right Caudate"
+        ],
+        "timestamp": "2026-05-20T16:38:24.607546"
+    },
+    {
+        "id": "677baacf-28c7-476b-a5d7-37fcd849bcf5",
+        "input": "men",
+        "emotion": "Primal Fear",
+        "pattern": "Significant bilateral amygdala firing indicating high-arousal threat processing.",
+        "regions": [
+            "Left Amygdala",
+            "Right Amygdala"
+        ],
+        "timestamp": "2026-05-20T16:38:25.642459"
+    },
+    {
+        "id": "3b3b3e02-88c2-42ff-8dae-04209c220b09",
+        "input": "man",
+        "emotion": "Nostalgic Recall",
+        "pattern": "Hippocampal pattern associated with the retrieval of memory-rich emotional context.",
+        "regions": [
+            "Left Hippocampus",
+            "Right Hippocampus"
+        ],
+        "timestamp": "2026-05-20T16:38:26.883314"
+    },
+    {
+        "id": "c7be5a2c-5ffd-4af0-aaf2-b014370acd6d",
+        "input": "women",
+        "emotion": "Nostalgic Recall",
+        "pattern": "Hippocampal pattern associated with the retrieval of memory-rich emotional context.",
+        "regions": [
+            "Left Hippocampus",
+            "Right Hippocampus"
+        ],
+        "timestamp": "2026-05-20T16:38:28.605867"
+    },
+    {
+        "id": "23b1b80f-d350-4cbb-9f51-7cafe78718ca",
+        "input": "woman",
+        "emotion": "Deep Satisfaction",
+        "pattern": "Activation of the ventral striatum's reward pathways and dopaminergic surge.",
+        "regions": [
+            "Left Striatum",
+            "Right Striatum"
+        ],
+        "timestamp": "2026-05-20T16:38:31.524007"
+    },
+    {
+        "id": "662c7571-2aef-46d0-aad2-d6a6882175f5",
+        "input": "human",
+        "emotion": "Nostalgic Recall",
+        "pattern": "Hippocampal pattern associated with the retrieval of memory-rich emotional context.",
+        "regions": [
+            "Left Hippocampus",
+            "Right Hippocampus"
+        ],
+        "timestamp": "2026-05-20T16:38:33.238283"
+    },
+    {
+        "id": "76dd59de-0e2f-4b8d-8f3d-36f9dc87ba9d",
+        "input": "man",
+        "emotion": "Sensory Hyper-Focus",
+        "pattern": "Intense thalamic relay activity suggesting heightened awareness of incoming stimuli.",
+        "regions": [
+            "Left Thalamus",
+            "Right Thalamus"
+        ],
+        "timestamp": "2026-05-20T16:38:34.956885"
+    },
+    {
+        "id": "2eb14c77-b161-4e48-8acc-e925222f9742",
+        "input": "men",
+        "emotion": "Nostalgic Recall",
+        "pattern": "Hippocampal pattern associated with the retrieval of memory-rich emotional context.",
+        "regions": [
+            "Left Hippocampus",
+            "Right Hippocampus"
+        ],
+        "timestamp": "2026-05-20T16:38:36.083244"
+    },
+    {
+        "id": "c99190c5-7e22-4a38-b7ee-e5c801f2730f",
+        "input": "men",
+        "emotion": "Nostalgic Recall",
+        "pattern": "Hippocampal pattern associated with the retrieval of memory-rich emotional context.",
+        "regions": [
+            "Left Hippocampus",
+            "Right Hippocampus"
+        ],
+        "timestamp": "2026-05-20T16:38:42.263679"
+    },
+    {
+        "id": "37b34955-4354-4f51-8748-acb33df68554",
+        "input": "men",
+        "emotion": "Nostalgic Recall",
+        "pattern": "Hippocampal pattern associated with the retrieval of memory-rich emotional context.",
+        "regions": [
+            "Left Hippocampus",
+            "Right Hippocampus"
+        ],
+        "timestamp": "2026-05-20T16:38:44.059270"
+    },
+    {
+        "id": "6932561b-631f-4eb3-8707-da18214ff4a6",
+        "input": "women",
+        "emotion": "Nostalgic Recall",
+        "pattern": "Hippocampal pattern associated with the retrieval of memory-rich emotional context.",
+        "regions": [
+            "Left Hippocampus",
+            "Right Hippocampus"
+        ],
+        "timestamp": "2026-05-20T16:38:47.783384"
+    },
+    {
+        "id": "98dc9f18-f06f-457c-b6a8-d99f2c0a1daa",
+        "input": "the man is sitting on a ledge eating an apple but his knife is dripping with blood",
+        "emotion": "Primal Fear",
+        "pattern": "Significant bilateral amygdala firing indicating high-arousal threat processing.",
+        "regions": [
+            "Left Amygdala",
+            "Right Amygdala"
+        ],
+        "timestamp": "2026-05-20T16:39:07.811688"
+    }
+]

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRIBEv2 Neural Analyser</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Outfit:wght@700&display=swap" rel="stylesheet">
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div id="stars-container"></div>
+    <div id="canvas-container"></div>
+    
+    <div id="app-wrapper">
+        <header>
+            <h1 class="main-title">TRIBEv2 <span class="light">ANALYSER</span></h1>
+            <p class="tagline">Neural Logic Projection</p>
+        </header>
+
+        <div id="controls-box" class="glass">
+            <input type="text" id="text-input" placeholder="Enter comma-separated words..." autocomplete="off">
+            <button id="analyze-btn">SCAN</button>
+        </div>
+
+        <div id="results-area">
+            <div class="results-header">
+                <h2>Neural History</h2>
+                <button id="clear-btn">Clear Log</button>
+            </div>
+            <div id="results-list"></div>
+        </div>
+
+        <div id="hover-tooltip" class="hidden"></div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

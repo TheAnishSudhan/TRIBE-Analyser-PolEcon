@@ -1,0 +1,11 @@
+cache_all_layers: false
+cache_n_layers: null
+contextualized: true
+event_types: Word
+infra.version: release
+layer_aggregation: mean
+layers: 0.6666666666666666
+model_name: Qwen/Qwen3-0.6B
+name: HuggingFaceText
+pretrained: true
+token_aggregation: mean

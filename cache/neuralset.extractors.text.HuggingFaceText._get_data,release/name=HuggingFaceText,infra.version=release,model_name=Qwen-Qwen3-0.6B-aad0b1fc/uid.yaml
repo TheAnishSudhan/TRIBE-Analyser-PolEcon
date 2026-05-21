@@ -1,0 +1,3 @@
+infra.version: release
+model_name: Qwen/Qwen3-0.6B
+name: HuggingFaceText
